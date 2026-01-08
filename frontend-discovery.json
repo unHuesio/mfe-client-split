@@ -1,0 +1,44 @@
+{
+	"microFrontEnds": {
+		"HomeMFE": [
+			{
+				"url": "http://localhost:8001/remoteEntry.js",
+				"metadata": {
+					"version": "1.0.0"
+				},
+				"extras": {
+					"name": "HomeMFE",
+					"alias": "HomeMFE",
+					"exposed": "HomeMFE",
+					"route": "/"		
+				}
+			}
+		],
+		"ProfileMFE": [
+			{
+				"url": "http://localhost:8002/remoteEntry.js",
+				"metadata": {
+					"version": "1.0.0"
+				},
+				"extras": {
+					"name": "ProfileMFE",
+					"alias": "ProfileMFE",
+					"exposed": "ProfileMFE"
+				}
+			}
+		],
+		"UserMFE": [
+			{
+				"url": "http://localhost:8003/remoteEntry.js",
+				"metadata": {
+					"version": "1.0.0"
+				},
+				"extras": {
+					"name": "UserMFE",
+					"alias": "UserMFE",
+					"exposed": "UserMFE"
+				}
+			}
+		]
+	}
+}

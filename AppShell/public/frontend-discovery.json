@@ -1,0 +1,18 @@
+{
+	"microFrontEnds": {
+		"HomeMFE": [
+			{
+				"url": "http://localhost:8001/remoteEntry.js",
+				"metadata": {
+					"version": "1.0.0"
+				},
+				"extras": {
+					"name": "HomeMFE",
+					"alias": "HomeMFE",
+					"exposed": "HomeMFE",
+					"route": "/"		
+				}
+			}
+		]
+	}
+}
